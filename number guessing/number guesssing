@@ -1,0 +1,19 @@
+import random
+
+# Generate a random number between 1 and 10
+number = random.randint(1, 10)
+
+print("Welcome to the Number Guessing Game!")
+print("I'm thinking of a number between 1 and 10.")
+
+# Loop until the user guesses correctly
+while True:
+    guess = int(input("Enter your guess: "))
+ 
+    if guess < number:
+        print("Try again!!")
+    elif guess > number:
+        print("Try again!!")
+    else:
+        print(" Congratulations You guessed correctly")
+        
